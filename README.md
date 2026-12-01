@@ -1,4 +1,4 @@
-# Разрез / Razrez
+﻿# Разрез / Razrez
 
 [Русская документация](#разрез--нарезка-stl-на-части-для-3d-печати) · [English](#english)
 
@@ -203,7 +203,7 @@ vite-plugin-singlefile.
 ## Тесты
 
 ```powershell
-npm test                    # 39 юнит-тестов геометрии
+npm test                    # 41 юнит-тест геометрии
 npm run test:e2e            # 49 проверок в headless Chromium
 node tests/check-encoding.mjs   # проверка кодировки исходников
 ```
