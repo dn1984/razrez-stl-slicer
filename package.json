@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "razrez-stl-slicer",
   "private": false,
   "version": "1.1.0",
@@ -16,7 +16,7 @@
     "test:e2e": "node tests/e2e/run.mjs"
   },
   "dependencies": {
-    "manifold-3d": "3.5.5",
+    "manifold-3d": "4.0.0",
     "three": "0.187.0"
   },
   "devDependencies": {
